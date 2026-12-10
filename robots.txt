@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gdeoko.github.io/oko-nedvizhimost-barnaul-sayt/sitemap.xml
